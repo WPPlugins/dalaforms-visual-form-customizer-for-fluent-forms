@@ -1,0 +1,5 @@
+/* Isolated preview chrome. Form styling remains owned by Fluent Forms and the customizer. */
+html,body.vfcff2317-preview-body{margin:0;min-height:100%;background:#fff}
+body.vfcff2317-preview-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1e293b}
+.vfcff2317-preview-content{margin:0 auto;padding:30px;max-width:760px}
+@media(max-width:600px){.vfcff2317-preview-content{padding:18px}}
